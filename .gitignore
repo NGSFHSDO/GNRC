@@ -1,0 +1,20 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local settings and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Local cooldown state and SQLite sidecars
+*.db-wal
+*.db-shm
+*.db-journal
+/news.google-news.sqlite3*
+
+# Timestamped data exports in the project root
+/20??????_??????.xlsx
